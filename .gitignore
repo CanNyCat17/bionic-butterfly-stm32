@@ -1,0 +1,14 @@
+Objects/
+Listings/
+*.axf
+*.o
+*.d
+*.hex
+*.bin
+*.map
+*.uvguix.*
+*.uvoptx
+JLinkLog.txt
+JLinkSettings.ini
+.DS_Store
+Thumbs.db
